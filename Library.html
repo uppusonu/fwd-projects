@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Library Book Quest Portal</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1> Library Book Quest Portal</h1>
+
+<input type="number" id="searchId" placeholder="Enter Book ID">
+<button onclick="searchBook()">Search</button>
+<button onclick="sortBooks()">Sort by Title</button>
+<button onclick="showAllBooks()">Show All Books</button>
+
+<h3>Borrow Book</h3>
+
+<input type="number" id="borrowId" placeholder="Enter Book ID">
+<button onclick="borrowBook()">Add to Borrow Queue</button>
+<button onclick="processBorrow()">Process Borrow</button>
+
+<h3> Output</h3>
+<div id="output"></div>
+
+<h3> Recently Viewed (Stack)</h3>
+<div id="recent"></div>
+
+<h3> Borrow Queue</h3>
+<div id="queue"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
